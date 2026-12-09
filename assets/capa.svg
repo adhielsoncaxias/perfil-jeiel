@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1d05"/>
+      <stop offset=".55" stop-color="#0f0b04"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="sol" cx=".5" cy=".95" r=".7">
+      <stop offset="0" stop-color="#f2c14e" stop-opacity=".45"/>
+      <stop offset=".45" stop-color="#f2c14e" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#f2c14e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9a3"/>
+      <stop offset=".5" stop-color="#f2c14e"/>
+      <stop offset="1" stop-color="#a8740f"/>
+    </linearGradient>
+    <linearGradient id="verde" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8dff6a"/>
+      <stop offset="1" stop-color="#2e9e1f"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4cd137" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#4cd137" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".6" stop-color="#070605" stop-opacity="0"/>
+      <stop offset="1" stop-color="#070605"/>
+    </linearGradient>
+    <pattern id="grade" width="52" height="40" patternUnits="userSpaceOnUse">
+      <path d="M52 0H0v40" fill="none" stroke="#f2c14e" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1040" height="400" fill="url(#ceu)"/>
+  <rect width="1040" height="400" fill="url(#grade)"/>
+
+  <!-- raios -->
+  <g fill="#f2c14e" opacity=".07">
+    <path d="M520 400 L80 0 H200 Z"/><path d="M520 400 L300 0 H400 Z"/>
+    <path d="M520 400 L470 0 H570 Z"/><path d="M520 400 L640 0 H740 Z"/>
+    <path d="M520 400 L840 0 H960 Z"/>
+  </g>
+  <rect width="1040" height="400" fill="url(#sol)"/>
+
+  <!-- coroa ao fundo -->
+  <path d="M410 150 L430 60 L475 105 L520 35 L565 105 L610 60 L630 150 Z M410 165 H630" fill="none" stroke="url(#ouro)" stroke-width="5" stroke-linejoin="round" opacity=".22"/>
+  <g fill="#f2c14e" opacity=".22"><circle cx="430" cy="55" r="8"/><circle cx="520" cy="28" r="9"/><circle cx="610" cy="55" r="8"/></g>
+
+  <!-- area da tendencia -->
+  <path d="M70 315 L170 287 L270 262 L370 218 L470 202 L570 183 L670 148 L770 130 L870 113 L970 78 L1040 60 V400 H0 V330 Z" fill="url(#area)"/>
+
+  <!-- velas -->
+  <g stroke-width="2.5" stroke-linecap="round">
+    <g stroke="#4cd137"><path d="M70 290V340M170 260V312M220 240V290M320 215V270M370 195V245M470 175V228M520 160V210M620 140V192M670 125V170M770 105V155M820 90V138M920 70V122M970 50V100"/></g>
+    <g stroke="#f2c14e"><path d="M120 282V325M270 245V285M420 200V238M570 165V200M720 130V166M870 96V130"/></g>
+  </g>
+  <g fill="url(#verde)">
+    <rect x="61" y="300" width="18" height="30" rx="2"/><rect x="161" y="270" width="18" height="35" rx="2"/>
+    <rect x="211" y="250" width="18" height="30" rx="2"/><rect x="311" y="225" width="18" height="37" rx="2"/>
+    <rect x="361" y="205" width="18" height="30" rx="2"/><rect x="461" y="185" width="18" height="35" rx="2"/>
+    <rect x="511" y="170" width="18" height="30" rx="2"/><rect x="611" y="150" width="18" height="35" rx="2"/>
+    <rect x="661" y="135" width="18" height="27" rx="2"/><rect x="761" y="115" width="18" height="33" rx="2"/>
+    <rect x="811" y="100" width="18" height="30" rx="2"/><rect x="911" y="80" width="18" height="35" rx="2"/>
+    <rect x="961" y="60" width="18" height="35" rx="2"/>
+  </g>
+  <g fill="url(#ouro)">
+    <rect x="111" y="290" width="18" height="25" rx="2"/><rect x="261" y="255" width="18" height="20" rx="2"/>
+    <rect x="411" y="210" width="18" height="18" rx="2"/><rect x="561" y="175" width="18" height="17" rx="2"/>
+    <rect x="711" y="140" width="18" height="18" rx="2"/><rect x="861" y="105" width="18" height="17" rx="2"/>
+  </g>
+
+  <!-- linha de tendencia -->
+  <path d="M40 345 L170 300 L270 280 L370 238 L470 222 L570 200 L670 168 L770 150 L870 130 L985 88" fill="none" stroke="url(#ouro)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+  <path d="M985 88 L962 88 M985 88 L978 110" stroke="#ffe9a3" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- brilhos -->
+  <g fill="#ffe9a3">
+    <circle cx="150" cy="70" r="1.6" opacity=".7"/><circle cx="330" cy="40" r="1.2" opacity=".6"/>
+    <circle cx="720" cy="50" r="1.5" opacity=".7"/><circle cx="890" cy="30" r="1.2" opacity=".6"/>
+    <circle cx="60" cy="140" r="1.2" opacity=".5"/><circle cx="1000" cy="170" r="1.4" opacity=".5"/>
+  </g>
+
+  <rect width="1040" height="400" fill="url(#fade)"/>
+</svg>
